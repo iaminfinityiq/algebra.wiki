@@ -1,0 +1,4 @@
+The simplify() function is used to simplify a term. Note that there are many simplify() functions in different objects. This one is in the Term object.
+<br>The simplify() function requires no arguments, simplifies the data in the `self.data` iterable and saves the new result in that same variable. It DOES NOT return anything.
+<br>There is also a warning when using the function: if you try to simplify which contains a Constant and a Variable of the same names or two Constants with the same names but different values, the function will throw a `ConstantError` which exists in the error module in this library.
+<br>(you might want to check out the Term object)
